@@ -1,0 +1,46 @@
+[
+  {
+    "timestamp": "2025-08-17T10:00:00Z",
+    "task": "Gatsby frontend integration",
+    "files_modified": [
+      "gatsby-config.js",
+      "src/pages/index.mdx",
+      "src/pages/search.mdx",
+      "src/pages/upload.mdx",
+      "src/pages/summarize.mdx",
+      "src/pages/dashboard.mdx",
+      "src/pages/profile.mdx",
+      "src/pages/help.mdx",
+      "src/pages/login.mdx",
+      "src/gatsby-theme-carbon/components/Header/index.js",
+      "src/gatsby-theme-carbon/components/LeftNav/ResourceLinks.js",
+      "src/gatsby-theme-carbon/components/Footer/index.js"
+    ],
+    "summary": "Integrated IBM Carbon Gatsby theme for the frontend. Created custom pages for search, upload, summarization, dashboard, profile, and help. Updated site navigation and branding to match AN. Zeph and Associates requirements."
+  },
+  {
+    "timestamp": "2025-08-17T11:00:00Z",
+    "task": "Documentation update",
+    "files_modified": [
+      "README.md"
+    ],
+    "summary": "Updated README.md with project structure, setup instructions, features, and development guidelines."
+  },
+  {
+    "timestamp": "2025-08-17T12:00:00Z",
+    "task": "Bug fixes",
+    "files_modified": [
+      "src/pages/index.mdx"
+    ],
+    "summary": "Fixed MDX syntax errors in index.mdx, including removing duplicate tags and incorrect MDX syntax that was causing build errors."
+  },
+  {
+    "timestamp": "2025-08-17T14:00:00Z",
+    "task": "ModuleBuildError fix",
+    "files_modified": [
+      "src/pages/index.mdx",
+      "src/images"
+    ],
+    "summary": "Fixed ModuleBuildError by properly importing required components from gatsby-theme-carbon and removed reference to non-existent image. Created images directory for future use."
+  }
+]

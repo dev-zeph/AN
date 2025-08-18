@@ -1,0 +1,42 @@
+@import '@carbon/styles/css/styles.css';
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'IBM Plex Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--cds-background);
+  color: var(--cds-text-primary);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  height: 100vh;
+}
+
+code {
+  font-family: 'IBM Plex Mono', Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* TEMPORARY DEVELOPMENT BANNER */
+.dev-banner {
+  background-color: #ff8f00;
+  color: #000000;
+  text-align: center;
+  padding: 0.5rem;
+  font-weight: bold;
+}
+
+.dev-banner p {
+  margin: 0;
+}
+
+.dev-banner p span {
+  color: #721c24;
+  font-weight: 600;
+}

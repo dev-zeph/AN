@@ -1,0 +1,186 @@
+.App {
+  width: 100%;
+  height: 100vh;
+}
+
+/* Black and White Theme */
+:root {
+  --brand-primary: #000000;
+  --brand-secondary: #ffffff;
+  --brand-accent: #f4f4f4;
+  --text-primary: #161616;
+  --text-secondary: #525252;
+  --border-color: #8d8d8d;
+}
+
+/* Header Styles */
+.site-header {
+  background-color: var(--brand-primary) !important;
+  color: var(--brand-secondary) !important;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.law-icon {
+  fill: var(--brand-secondary);
+  margin-right: 8px;
+}
+
+/* Login Page Styles */
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--brand-accent);
+}
+
+.login-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: var(--brand-secondary);
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border-color);
+}
+
+.login-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.login-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.login-logo svg {
+  fill: var(--brand-primary);
+}
+
+.login-header h1 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.login-header h4 {
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.forgot-password {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.forgot-password a {
+  color: var(--brand-primary);
+  text-decoration: none;
+}
+
+.login-button {
+  background-color: var(--brand-primary) !important;
+  color: var(--brand-secondary) !important;
+  width: 100%;
+}
+
+/* Dashboard Styles */
+.dashboard-container {
+  padding: 2rem;
+  background-color: var(--brand-accent);
+}
+
+.welcome-text {
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.search-form {
+  display: flex;
+  margin-bottom: 2rem;
+  gap: 1rem;
+  align-items: flex-end;
+}
+
+.search-button {
+  height: 48px;
+  background-color: var(--brand-primary) !important;
+  color: var(--brand-secondary) !important;
+}
+
+.summary-tile {
+  margin-top: 1.5rem;
+  background-color: var(--brand-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.empty-state {
+  padding: 3rem;
+  text-align: center;
+  background-color: var(--brand-secondary);
+  color: var(--text-secondary);
+}
+
+/* Upload Form Styles */
+.upload-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: var(--brand-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.upload-container h3 {
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+.upload-notification {
+  margin-bottom: 1.5rem;
+}
+
+/* Table Styles */
+.cds--data-table {
+  background-color: var(--brand-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.cds--table-header-label {
+  color: var(--text-primary);
+}
+
+.cds--data-table tbody tr td {
+  color: var(--text-secondary);
+}
+
+.cds--data-table tbody tr:hover {
+  background-color: var(--brand-accent);
+}
+
+/* Button Styles */
+.cds--btn--primary {
+  background-color: var(--brand-primary);
+}
+
+.cds--btn--ghost:hover {
+  background-color: var(--brand-accent);
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
